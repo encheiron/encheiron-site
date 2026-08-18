@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Encheiron — Building Technology That Solves Everyday Problems</title>
+<meta name="description" content="Encheiron is a Nigerian software studio building web apps, mobile apps, SaaS platforms, and assistive hardware for business, time, money, health, and accessibility." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="icon" type="image/x-icon" href="./assets/enchlogo-nobg.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          bg: "#09090B",
+          surface: "#18181B",
+          violet: { DEFAULT: "#7C3AED", soft: "#A78BFA" },
+          lime: "#A3E635",
+          ink: "#FAFAFA",
+          muted: "#A1A1AA",
+        },
+        fontFamily: {
+          display: ["Space Grotesk", "Inter", "sans-serif"],
+          sans: ["Inter", "sans-serif"],
+        },
+        borderRadius: {
+          xl2: "24px",
+        },
+      },
+    },
+  };
+</script>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="bg-bg text-ink font-sans overflow-x-hidden">
+
+<!-- ================= NAV ================= -->
+<header id="site-nav" class="fixed top-0 inset-x-0 z-50">
+  <nav class="max-w-7xl mx-auto flex items-center justify-between px-6 md:px-8 py-4">
+    <a href="index.html" class="flex items-center gap-2.5 shrink-0">
+      <img src="./assets/enchlogo-nobg.png" alt="logo" class="w-10">
+      <span class="font-display font-semibold text-lg tracking-tight">Encheiron</span>
+    </a>
+
+    <div class="hidden md:flex items-center gap-8">
+      <a data-nav-link="index.html" href="index.html" class="nav-link text-sm font-medium">Home</a>
+      <a data-nav-link="products.html" href="products.html" class="nav-link text-sm font-medium">Products</a>
+      <a data-nav-link="blog.html" href="blog.html" class="nav-link text-sm font-medium">Blog</a>
+      <a data-nav-link="contact.html" href="contact.html" class="nav-link text-sm font-medium">Contact</a>
+    </div>
+
+    <div class="hidden md:block">
+      <a href="contact.html" class="btn-primary text-sm font-semibold px-5 py-2.5 rounded-full text-white">Let's Talk</a>
+    </div>
+
+    <button id="nav-toggle" aria-label="Toggle menu" aria-expanded="false" class="md:hidden w-10 h-10 rounded-lg border border-white/10 flex items-center justify-center">
+      <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+    </button>
+  </nav>
+
+  <div id="mobile-menu" class="hidden md:hidden flex-col gap-1 px-6 pb-5 glass mx-4 rounded-2xl">
+    <a data-nav-link="index.html" href="index.html" class="nav-link py-2.5 text-sm font-medium">Home</a>
+    <a data-nav-link="products.html" href="products.html" class="nav-link py-2.5 text-sm font-medium">Products</a>
+    <a data-nav-link="blog.html" href="blog.html" class="nav-link py-2.5 text-sm font-medium">Blog</a>
+    <a data-nav-link="contact.html" href="contact.html" class="nav-link py-2.5 text-sm font-medium">Contact</a>
+    <a href="contact.html" class="btn-primary text-center text-sm font-semibold px-5 py-2.5 rounded-full text-white mt-2">Let's Talk</a>
+  </div>
+</header>
+
+<main>
+  <!-- ================= HERO ================= -->
+  <section class="relative pt-36 pb-20 md:pt-44 md:pb-28 px-6 md:px-8">
+    <div class="blob w-[420px] h-[420px] bg-violet/30 -top-20 -left-32"></div>
+    <div class="blob w-[380px] h-[380px] bg-lime/15 top-40 right-0"></div>
+
+    <div class="max-w-7xl mx-auto relative z-10">
+      <div data-aos="fade-up" class="inline-flex items-center gap-3 glass rounded-full px-5 py-2.5 mb-8">
+        <span class="flex items-center gap-1.5 text-xs font-semibold tracking-wide">
+          <span class="w-1.5 h-1.5 rounded-full bg-lime pulse-dot"></span>
+          <span class="text-violet-soft">Startup</span>
+        </span>
+        <span class="w-px h-3 bg-white/15"></span>
+        <span class="text-xs font-semibold text-muted">Nigeria</span>
+      </div>
+
+      <div class="grid lg:grid-cols-[1.15fr_0.85fr] gap-12 lg:gap-10 items-center">
+        <div data-aos="fade-right">
+          <h1 class="font-display font-bold text-4xl sm:text-5xl lg:text-6xl leading-[1.08] tracking-tight max-w-xl">
+            Building Technology That Solves Everyday Problems.
+          </h1>
+          <p class="mt-6 text-muted text-lg leading-relaxed max-w-lg">
+            We create <span class="text-ink font-medium">web apps, mobile apps, SaaS platforms, and assistive hardware</span> that help people manage business, time, money, health, and accessibility.
+          </p>
+          <p class="mt-4 text-sm font-semibold text-lime tracking-wide">Built in Nigeria. Designed for the world.</p>
+
+          <div class="mt-9 flex flex-wrap items-center gap-4">
+            <a href="products.html" class="btn-primary inline-flex items-center gap-2 text-sm font-semibold px-6 py-3.5 rounded-full text-white">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              Explore Products
+            </a>
+            <a href="contact.html" class="btn-ghost inline-flex items-center gap-2 text-sm font-semibold px-6 py-3.5 rounded-full">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+              Let's Talk
+            </a>
+          </div>
+        </div>
+
+        <div data-aos="fade-left" class="relative">
+          <div class="glass-strong rounded-xl2 p-2 glow-violet-soft">
+            <div class="mock-screen aspect-[4/5] sm:aspect-square flex flex-col items-center justify-center gap-4 relative">
+              <div class="blob w-52 h-52 bg-violet/25 top-6 left-6"></div>
+              <div class="blob w-40 h-40 bg-lime/15 bottom-6 right-6"></div>
+              <button aria-label="Play product showcase video" class="relative z-10 w-16 h-16 rounded-full bg-white/95 flex items-center justify-center shadow-lg hover:scale-105 transition-transform">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 text-bg ml-1" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg>
+              </button>
+              <div class="relative z-10 text-center px-6">
+                <p class="font-display font-semibold text-lg">Product Showcase Video</p>
+                <p class="text-muted text-sm mt-1.5 max-w-[240px] mx-auto">Reserved space for your company intro or product demo.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TRUSTED STATEMENT ================= -->
+  <section class="px-6 md:px-8 -mt-2 md:-mt-6 relative z-10 pb-20">
+    <div data-aos="zoom-in" class="max-w-3xl mx-auto glass rounded-2xl border-l-2 border-l-lime px-7 py-6">
+      <p class="text-base sm:text-lg text-ink/90 leading-relaxed">
+        A small team with big ideas. We focus on building products that are <span class="text-lime font-medium">useful, affordable, and scalable</span> for African businesses and communities.
+      </p>
+    </div>
+  </section>
+
+  <!-- ================= WHAT WE BUILD ================= -->
+  <section class="px-6 md:px-8 py-16 md:py-24">
+    <div class="max-w-7xl mx-auto">
+      <div data-aos="fade-up" class="max-w-xl mb-12">
+        <span class="text-xs font-semibold tracking-widest text-violet-soft uppercase">What we build</span>
+        <h2 class="font-display font-bold text-3xl sm:text-4xl mt-3">Four disciplines, one goal.</h2>
+      </div>
+
+     <div class="grid md:grid-cols-3 gap-6"> 
+  <!-- SaaS --> 
+  <div data-aos="fade-up" class="card p-6"> 
+    <img src="./assets//what-we-build/encimage3.jpeg" alt="SaaS Solutions" class="h-48 w-full object-cover rounded-lg"> 
+    <h3 class="font-display font-semibold text-lg mt-5">SaaS Solutions</h3> 
+    <p class="text-muted text-sm mt-2 leading-relaxed">Business management platforms, automation tools, CRM systems, and cloud software.</p> 
+  </div> 
+
+  <!-- Mobile --> 
+  <div data-aos="fade-up" data-aos-delay="100" class="card p-6"> 
+    <img src="./assets//what-we-build/encimage2.jpeg" alt="Mobile Apps" class="h-48 w-full object-cover rounded-lg"> 
+    <h3 class="font-display font-semibold text-lg mt-5">Mobile Apps</h3> 
+    <p class="text-muted text-sm mt-2 leading-relaxed">Apps that help people organize time, money, productivity, and health.</p> 
+  </div> 
+
+  <!-- Hardware --> 
+  <div data-aos="fade-up" data-aos-delay="200" class="card p-6"> 
+    <img src="./assets//what-we-build/encimage1.jpeg" alt="Assistive Hardware" class="h-48 w-full object-cover rounded-lg"> 
+    <h3 class="font-display font-semibold text-lg mt-5">Assistive Hardware</h3> 
+    <p class="text-muted text-sm mt-2 leading-relaxed">Future innovations designed to improve independence for people living with disabilities.</p> 
+  </div> 
+</div>
+
+    </div>
+  </section>
+
+  <!-- ================= WHY WE BUILD ================= -->
+  <section class="px-6 md:px-8 py-16 md:py-24 bg-surface/40 border-y border-white/5">
+    <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+      <div data-aos="fade-right" class="grid grid-cols-3 gap-3">
+        <div class="rounded-2xl overflow-hidden border border-white/10 aspect-[3/4] col-span-2 row-span-2 relative mock-screen">
+          <svg viewBox="0 0 200 260" class="w-full h-full">
+            <rect width="200" height="260" fill="#111116"/>
+            <rect x="16" y="18" width="80" height="10" rx="3" fill="#7C3AED" opacity="0.7"/>
+            <rect x="16" y="40" width="168" height="60" rx="10" fill="#1c1c22"/>
+            <polyline points="24,80 50,60 78,72 108,44 140,58 172,40" fill="none" stroke="#A3E635" stroke-width="2.5"/>
+            <rect x="16" y="112" width="80" height="60" rx="10" fill="#1c1c22"/>
+            <rect x="104" y="112" width="80" height="60" rx="10" fill="#1c1c22"/>
+            <circle cx="56" cy="142" r="18" fill="none" stroke="#7C3AED" stroke-width="6"/>
+            <rect x="120" y="130" width="48" height="8" rx="4" fill="#A3E635" opacity="0.7"/>
+            <rect x="120" y="146" width="30" height="8" rx="4" fill="#3f3f46"/>
+            <rect x="16" y="184" width="168" height="60" rx="10" fill="#1c1c22"/>
+          </svg>
+        </div>
+        <div class="rounded-2xl overflow-hidden border border-white/10 aspect-square mock-screen flex items-center justify-center">
+          <svg viewBox="0 0 60 60" class="w-10 h-10 text-violet-soft"><circle cx="30" cy="30" r="22" fill="none" stroke="currentColor" stroke-width="4" stroke-dasharray="90 50"/></svg>
+        </div>
+        <div class="rounded-2xl overflow-hidden border border-white/10 aspect-square mock-screen flex items-center justify-center">
+          <svg viewBox="0 0 60 60" class="w-10 h-10 text-lime"><path d="M30 6l7 16 17 2-13 12 4 17-15-9-15 9 4-17-13-12 17-2z" fill="currentColor"/></svg>
+        </div>
+      </div>
+
+      <div data-aos="fade-left">
+        <span class="text-xs font-semibold tracking-widest text-violet-soft uppercase">Why we build</span>
+        <h2 class="font-display font-bold text-3xl sm:text-4xl mt-3 leading-tight">Technology should remove obstacles — not create them.</h2>
+        <p class="mt-6 text-muted text-lg leading-relaxed">
+          Our mission is to create practical digital products that make work simpler, businesses stronger, and everyday life easier.
+        </p>
+        <p class="mt-4 text-ink font-medium text-lg">
+          We believe the next generation of innovation can be built from Africa.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FEATURED PRODUCTS ================= -->
+  <section class="px-6 md:px-8 py-16 md:py-24">
+    <div class="max-w-7xl mx-auto">
+      <div data-aos="fade-up" class="flex flex-wrap items-end justify-between gap-4 mb-12">
+        <div>
+          <span class="text-xs font-semibold tracking-widest text-violet-soft uppercase">Featured products</span>
+          <h2 class="font-display font-bold text-3xl sm:text-4xl mt-3">shipped products</h2>
+        </div>
+        <a href="products.html" class="nav-link text-sm font-semibold inline-flex items-center gap-1.5">
+          View all products
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </a>
+      </div>
+<div class="grid md:grid-cols-3 gap-6">
+  <!-- HotelFlow -->
+  <div data-aos="fade-up" class="card overflow-hidden">
+    <img src="./assets/projects/encimage5.jpeg" alt="HotelFlow" class="w-full h-48 object-cover">
+
+    <div class="px-6 pb-6 mt-5">
+      <h3 class="font-display font-semibold text-lg">HotelFlow</h3>
+      <p class="text-muted text-sm mt-1.5">Complete hotel management platform.</p>
+      <p class="text-xs text-muted/80 mt-3">Reservations · Inventory · Staff · Payments</p>
+    </div>
+  </div>
+
+  <!-- CampaignHub -->
+  <div data-aos="fade-up" data-aos-delay="100" class="card overflow-hidden">
+    <img src="./assets/projects/encimage6.jpeg" alt="CampaignHub" class="w-full h-48 object-cover">
+
+    <div class="px-6 pb-6 mt-5">
+      <h3 class="font-display font-semibold text-lg">CampaignHub</h3>
+      <p class="text-muted text-sm mt-1.5">Marketing automation made simple.</p>
+      <p class="text-xs text-muted/80 mt-3">Email · SMS · WhatsApp · Social Media</p>
+    </div>
+  </div>
+
+  <!-- MoneyTrack -->
+  <div data-aos="fade-up" data-aos-delay="200" class="card overflow-hidden">
+    <img src="./assets/projects/encimage7.jpeg" alt="MoneyTrack" class="w-full h-48 object-cover">
+
+    <div class="px-6 pb-6 mt-5">
+      <h3 class="font-display font-semibold text-lg">MoneyTrack</h3>
+      <p class="text-muted text-sm mt-1.5">Personal finance app.</p>
+      <p class="text-xs text-muted/80 mt-3">Budgeting · Savings · Insights</p>
+    </div>
+  </div>
+</div>
+
+    </div>
+  </section>
+
+  <!-- ================= OUR PROCESS ================= -->
+  <section class="px-6 md:px-8 py-16 md:py-24 bg-surface/40 border-y border-white/5">
+    <div class="max-w-7xl mx-auto">
+      <div data-aos="fade-up" class="max-w-xl mb-14">
+        <span class="text-xs font-semibold tracking-widest text-violet-soft uppercase">Our process</span>
+        <h2 class="font-display font-bold text-3xl sm:text-4xl mt-3">From idea to shipped product.</h2>
+      </div>
+
+      <div class="relative">
+        <div class="process-line hidden md:block absolute top-6 left-[12.5%] right-[12.5%] h-px"></div>
+        <div class="grid md:grid-cols-4 gap-8 md:gap-6 relative">
+          <div data-aos="fade-up" class="relative">
+            <div class="w-12 h-12 rounded-full glass-strong flex items-center justify-center font-display font-bold text-violet-soft relative z-10">01</div>
+            <h3 class="font-display font-semibold text-lg mt-5">Discover</h3>
+            <p class="text-muted text-sm mt-2 leading-relaxed">Understand the problem.</p>
+          </div>
+          <div data-aos="fade-up" data-aos-delay="100" class="relative">
+            <div class="w-12 h-12 rounded-full glass-strong flex items-center justify-center font-display font-bold text-violet-soft relative z-10">02</div>
+            <h3 class="font-display font-semibold text-lg mt-5">Design</h3>
+            <p class="text-muted text-sm mt-2 leading-relaxed">Build user-first experiences.</p>
+          </div>
+          <div data-aos="fade-up" data-aos-delay="200" class="relative">
+            <div class="w-12 h-12 rounded-full glass-strong flex items-center justify-center font-display font-bold text-lime relative z-10">03</div>
+            <h3 class="font-display font-semibold text-lg mt-5">Develop</h3>
+            <p class="text-muted text-sm mt-2 leading-relaxed">Deliver scalable technology.</p>
+          </div>
+          <div data-aos="fade-up" data-aos-delay="300" class="relative">
+            <div class="w-12 h-12 rounded-full glass-strong flex items-center justify-center font-display font-bold text-lime relative z-10">04</div>
+            <h3 class="font-display font-semibold text-lg mt-5">Grow</h3>
+            <p class="text-muted text-sm mt-2 leading-relaxed">Improve continuously with feedback.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= STATS ================= -->
+  <section class="px-6 md:px-8 py-16 md:py-20">
+    <div class="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
+      <div data-aos="zoom-in" class="card text-center py-9 px-4">
+        <p class="font-display font-bold text-3xl sm:text-4xl text-lime glow-lime-text"><span data-count-to="5" data-suffix="+">0</span></p>
+        <p class="text-muted text-sm mt-2">Team Members</p>
+      </div>
+      <div data-aos="zoom-in" data-aos-delay="100" class="card text-center py-9 px-4">
+        <p class="font-display font-bold text-3xl sm:text-4xl text-lime glow-lime-text"><span data-count-to="3">0</span></p>
+        <p class="text-muted text-sm mt-2">Active Products</p>
+      </div>
+      <div data-aos="zoom-in" data-aos-delay="200" class="card text-center py-9 px-4">
+        <p class="font-display font-bold text-3xl sm:text-4xl text-lime glow-lime-text"><span data-count-to="100" data-suffix="%">0</span></p>
+        <p class="text-muted text-sm mt-2">Built In-House</p>
+      </div>
+      <div data-aos="zoom-in" data-aos-delay="300" class="card text-center py-9 px-4">
+        <p class="font-display font-bold text-3xl sm:text-4xl text-lime glow-lime-text">Nigeria</p>
+        <p class="text-muted text-sm mt-2">Our Base</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CTA ================= -->
+  <section class="px-6 md:px-8 py-20 md:py-28">
+    <div data-aos="zoom-in" class="max-w-4xl mx-auto text-center relative">
+      <div class="blob w-72 h-72 bg-violet/25 -top-10 left-1/2 -translate-x-1/2"></div>
+      <div class="relative z-10">
+        <h2 class="font-display font-bold text-3xl sm:text-4xl md:text-5xl leading-tight">Have an idea worth building?</h2>
+        <p class="text-muted text-lg mt-5">Let's create technology people actually love using.</p>
+        <a href="contact.html" class="btn-primary float inline-flex items-center gap-2 text-sm font-semibold px-7 py-4 rounded-full text-white mt-9">
+          Start a Project
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="px-6 md:px-8 pb-8">
+  <div class="max-w-7xl mx-auto glass rounded-2xl px-7 py-8">
+    <div class="flex flex-col md:flex-row md:items-center justify-between gap-6">
+      <div>
+        <div class="flex items-center gap-2.5">
+          <img src="./assets/enchlogo-nobg.png" alt="logo" class="w-5">
+      <span class="font-display font-semibold text-lg tracking-tight">Encheiron</span>
+        </div>
+        <p class="text-muted text-sm mt-2">Building practical technology from Nigeria.</p>
+      </div>
+      <div class="flex flex-wrap gap-x-8 gap-y-2">
+        <a href="index.html" class="nav-link text-sm font-medium">Home</a>
+        <a href="products.html" class="nav-link text-sm font-medium">Products</a>
+        <a href="blog.html" class="nav-link text-sm font-medium">Blog</a>
+        <a href="contact.html" class="nav-link text-sm font-medium">Contact</a>
+      </div>
+    </div>
+    <div class="h-px bg-white/10 my-6"></div>
+    <div class="flex flex-col-reverse sm:flex-row items-center justify-between gap-4">
+      <p class="text-muted text-xs">© <span id="current-year">2026</span> Encheiron. All rights reserved.</p>
+      <div class="flex items-center gap-4 text-muted">
+        <a href="#" aria-label="GitHub" class="hover:text-ink transition-colors"><svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.04-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.56-.29-5.25-1.28-5.25-5.7 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.77.12 3.06.74.8 1.18 1.83 1.18 3.09 0 4.43-2.7 5.4-5.27 5.69.42.36.78 1.08.78 2.18 0 1.58-.01 2.85-.01 3.24 0 .31.21.67.8.56A10.52 10.52 0 0 0 23.5 12c0-6.27-5.23-11.5-11.5-11.5z"/></svg></a>
+        <a href="#" aria-label="LinkedIn" class="hover:text-ink transition-colors"><svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.11 20.45H3.56V9h3.55v11.45z"/></svg></a>
+        <a href="#" aria-label="X" class="hover:text-ink transition-colors"><svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-7.6 8.7L23 22h-7l-5.5-6.6L4.1 22H1l8.1-9.3L1 2h7.2l5 6.1L18.9 2zm-1.2 18h1.7L6.4 4H4.6l13.1 16z"/></svg></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="js/aos-init.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
